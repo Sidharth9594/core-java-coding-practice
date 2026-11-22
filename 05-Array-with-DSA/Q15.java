@@ -38,8 +38,6 @@ public class Q15
          b[i] = sc.nextInt();
       }
       
-      int count = 1;
-      
       System.out.print("Common Elements: ");
       for(int i=0 ; i<a.length ; i++)
       {
